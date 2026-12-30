@@ -2,7 +2,7 @@
 
 **`Desenvolvedor Web | Estudante de Cibersegurança`**
 
-Me chamo Miqueias Espindola, sou desenvolvedor web e estudante de cibersegurança. Sou apaixonado por tecnologia e desenvolvo sites e sistemas web completos, da interface ao banco de dados e à publicação no servidor, trabalhando principalmente com React, TypeScript e Node.js. Aqui no GitHub você encontra meus projetos, como o [site da BR_INFOTEC](https://github.com/MiqueiasEspindola/Site-Br-Infotec), feito para um cliente de assistência técnica.
+Me chamo Miqueias Espindola, sou desenvolvedor web e estudante de cibersegurança. Sou apaixonado por tecnologia e desenvolvo sites e sistemas web completos, da interface ao banco de dados e à publicação no servidor, trabalhando principalmente com React, TypeScript e Node.js. Aqui no GitHub você encontra meus projetos, como a loja [Maison's Ane](https://maisonsane.netlify.app), de pulseiras de miçanga com pedidos pelo WhatsApp ([código](https://github.com/MiqueiasEspindola/anne-pulseiras)), e o [site da BR_INFOTEC](https://github.com/MiqueiasEspindola/Site-Br-Infotec), feito para um cliente de assistência técnica.
 
 💼 **Perfil comercial:** [CyberRoot.dev](https://www.instagram.com/cyberroot.dev/), a marca com que apresento meu trabalho e base da minha futura empresa.
 
