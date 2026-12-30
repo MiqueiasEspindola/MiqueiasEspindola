@@ -4,7 +4,16 @@
 
 Me chamo Miqueias Espindola, sou desenvolvedor web e estudante de cibersegurança. Sou apaixonado por tecnologia e desenvolvo sites e sistemas web completos, da interface ao banco de dados e à publicação no servidor, trabalhando principalmente com React, TypeScript e Node.js. Aqui no GitHub você encontra meus projetos, como o [site da BR_INFOTEC](https://github.com/MiqueiasEspindola/Site-Br-Infotec), feito para um cliente de assistência técnica.
 
+💼 **Perfil comercial:** [CyberRoot.dev](https://www.instagram.com/cyberroot.dev/), a marca com que apresento meu trabalho e base da minha futura empresa.
+
 <p align="left">
+    <a href="https://www.instagram.com/cyberroot.dev/">
+        <img 
+            alt="Instagram" 
+            title="Me siga no Instagram" 
+            src="https://img.shields.io/badge/Instagram-cyberroot.dev-E4405F?style=for-the-badge&labelColor=C13584&logo=instagram&logoColor=white"
+        />
+    </a>
     <a href="https://github.com/MiqueiasEspindola?tab=repositories">
         <img 
             alt="Repositórios" 
